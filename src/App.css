@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.form {
+  width: 380px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+.currencyForm {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.currencyForm h1 {
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+.currencyForm label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+}
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+input:focus,
+select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15);
+}
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(79, 70, 229, 0.35);
+}
+button:active {
+  transform: scale(0.97);
+}
+.result {
+  margin-top: 20px;
+  padding: 18px;
+  text-align: center;
+  border-radius: 12px;
+  background: #eef2ff;
+  color: #312e81;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.swapBtn {
+  width: 45px;
+  height: 45px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: #4f46e5;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.swapBtn:hover {
+  transform: rotate(180deg);
+  background: #4338ca;
+}
